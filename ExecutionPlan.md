@@ -1,5 +1,5 @@
 # ExecutionPlan.md
-## LLM-Powered File System Assistant — Step-by-Step Execution Guide
+## LLM-Powered File System Assistant — Step-by-Step Execution Guides
 
 > **Document Version:** 1.0  
 > **Related Docs:** [RequirementPlan.md](./RequirementPlan.md) | [ImplementationPlan.md](./ImplementationPlan.md) | [ArchitecturePlan.md](./ArchitecturePlan.md)
