@@ -1,0 +1,29 @@
+Alice Johnson
+Email: alice.johnson@example.com | Phone: +1-555-101-0001 | GitHub: github.com/alicejohnson
+
+SUMMARY
+Results-driven Machine Learning Engineer with 6 years of experience building and deploying
+production ML pipelines. Passionate about Python, TensorFlow, and turning data into insights.
+
+SKILLS
+Python, TensorFlow, Keras, scikit-learn, pandas, NumPy, SQL, Docker, Git, Jupyter Notebook,
+Machine Learning, Deep Learning, Natural Language Processing
+
+WORK EXPERIENCE
+Senior ML Engineer at DataStream Inc. | 2021 – Present
+- Designed and deployed a real-time fraud detection model using Python and TensorFlow, reducing
+  false positives by 30%.
+- Built automated feature engineering pipelines using pandas and scikit-learn.
+- Led a team of 4 engineers to deliver an NLP-based document classifier.
+
+ML Engineer at Quantify Analytics | 2018 – 2021
+- Developed regression and classification models for customer churn prediction.
+- Maintained data preprocessing scripts in Python for ETL workflows.
+- Collaborated with the DevOps team to containerise models with Docker.
+
+EDUCATION
+M.Sc. Computer Science (Machine Learning), Stanford University, 2018
+
+CERTIFICATIONS
+- TensorFlow Developer Certificate (Google), 2022
+- AWS Certified Machine Learning Specialty, 2021

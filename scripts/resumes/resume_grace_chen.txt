@@ -1,0 +1,27 @@
+Grace Chen
+Email: grace.chen@example.com | Phone: +1-555-103-0003 | GitHub: github.com/gracechen
+
+SUMMARY
+Machine Learning Researcher and Engineer with a focus on computer vision and NLP.
+Experienced with Python, PyTorch, TensorFlow, and deploying scalable ML services.
+
+SKILLS
+Python, PyTorch, TensorFlow, OpenCV, Hugging Face Transformers, scikit-learn, SQL,
+Azure ML, MLflow, Docker, Kubernetes, Jupyter Notebook, pandas, NumPy, Git
+
+WORK EXPERIENCE
+ML Research Engineer at VisionAI Labs | 2022 – Present
+- Developed a custom object detection model using PyTorch achieving 94% mAP on benchmark datasets.
+- Fine-tuned BERT and GPT-2 models for domain-specific NLP tasks using Hugging Face Transformers.
+- Deployed trained models as microservices on Azure Kubernetes Service (AKS).
+
+Data Scientist at InsightBI | 2019 – 2022
+- Built end-to-end ML pipelines in Python for retail demand forecasting, improving accuracy by 22%.
+- Used TensorFlow to train a time-series LSTM model for inventory prediction.
+- Managed experiment tracking with MLflow.
+
+EDUCATION
+M.Sc. Artificial Intelligence, Carnegie Mellon University, 2019
+
+CERTIFICATIONS
+- Microsoft Certified: Azure AI Engineer Associate, 2023

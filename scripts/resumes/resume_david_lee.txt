@@ -1,0 +1,27 @@
+David Lee
+Email: david.lee@example.com | Phone: +1-555-102-0002 | GitHub: github.com/davidlee
+
+SUMMARY
+Creative and detail-oriented Frontend Developer with 5 years of experience building
+responsive, accessible web applications using React, TypeScript, and modern CSS frameworks.
+
+SKILLS
+React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Redux, Next.js,
+Jest, Cypress, Git, Figma, REST APIs, GraphQL, Webpack, Vite
+
+WORK EXPERIENCE
+Senior Frontend Developer at UXCraft Studios | 2022 – Present
+- Built a component library in React and TypeScript used across 12 product teams.
+- Improved Core Web Vitals (LCP, CLS) scores by 40% through code-splitting and lazy loading.
+- Collaborated with UX designers using Figma to implement pixel-perfect interfaces.
+
+Frontend Developer at WebSpark Agency | 2019 – 2022
+- Developed 20+ client websites using React and Next.js with SSR and SSG.
+- Integrated REST APIs and GraphQL endpoints into interactive dashboards.
+- Wrote unit and e2e tests using Jest and Cypress.
+
+EDUCATION
+B.Sc. Computer Science, UCLA, 2019
+
+CERTIFICATIONS
+- Meta Front-End Developer Professional Certificate, 2023

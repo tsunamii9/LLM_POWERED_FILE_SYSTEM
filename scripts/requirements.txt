@@ -1,0 +1,14 @@
+# LLM Integration
+openai>=1.0.0
+
+# File Parsing
+pdfplumber>=0.10.0
+python-docx>=0.8.11
+fpdf2>=2.7.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-mock>=3.12.0

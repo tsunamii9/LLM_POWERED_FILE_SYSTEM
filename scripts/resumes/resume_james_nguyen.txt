@@ -1,0 +1,27 @@
+James Nguyen
+Email: james.nguyen@example.com | Phone: +1-555-104-0004 | GitHub: github.com/jamesnguyen
+
+SUMMARY
+Full-Stack JavaScript Developer specialising in Node.js backend services and React frontends.
+Proven track record building high-traffic APIs and real-time features at scale.
+
+SKILLS
+Node.js, Express.js, React, JavaScript (ES6+), TypeScript, MongoDB, PostgreSQL,
+Redis, Docker, Kubernetes, REST APIs, WebSockets, Jest, Git, AWS (EC2, S3, Lambda)
+
+WORK EXPERIENCE
+Senior Backend Developer at StreamFlow Inc. | 2021 – Present
+- Architected and maintained a Node.js/Express REST API serving 2M+ daily requests.
+- Integrated MongoDB and Redis caching to reduce API response times by 50%.
+- Built real-time notification features using WebSockets.
+
+Full-Stack Developer at DevHive | 2018 – 2021
+- Delivered 10+ web applications using React on the frontend and Node.js on the backend.
+- Designed PostgreSQL schemas and wrote optimised SQL queries.
+- Containerised applications with Docker and deployed to AWS EC2.
+
+EDUCATION
+B.Sc. Software Engineering, University of Texas at Austin, 2018
+
+CERTIFICATIONS
+- AWS Certified Developer – Associate, 2022

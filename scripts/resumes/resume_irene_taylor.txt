@@ -1,0 +1,28 @@
+Irene Taylor
+Email: irene.taylor@example.com | Phone: +1-555-105-0005 | GitHub: github.com/irenetaylor
+
+SUMMARY
+Data Scientist with expertise in statistical modelling, Python, R, and SQL.
+Experienced in transforming complex datasets into actionable business insights.
+
+SKILLS
+Python, R, SQL, pandas, NumPy, scikit-learn, ggplot2, Tableau, Power BI,
+Machine Learning, A/B Testing, Statistical Analysis, Jupyter Notebook, Git
+
+WORK EXPERIENCE
+Senior Data Scientist at PharmaInsights Corp. | 2021 – Present
+- Built predictive models in Python (scikit-learn) for clinical trial outcome analysis.
+- Used R and ggplot2 to produce exploratory data analysis reports shared with stakeholders.
+- Designed and ran A/B experiments to validate product hypotheses.
+
+Data Analyst at RetailMetrics Ltd. | 2018 – 2021
+- Wrote complex SQL queries against PostgreSQL databases to extract business KPIs.
+- Created Tableau and Power BI dashboards for executive reporting.
+- Automated data cleaning pipelines in Python, saving 10 hours/week of manual effort.
+
+EDUCATION
+M.Sc. Statistics, University of Michigan, 2018
+
+CERTIFICATIONS
+- Google Data Analytics Professional Certificate, 2022
+- Tableau Desktop Specialist, 2021
